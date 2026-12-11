@@ -1,51 +1,55 @@
 # 💻 Plano de Desenvolvimento — 30 Dias de Código
 
-Projeto de desenvolvimento em dupla com duração de **30 dias**, criado para fortalecer conhecimentos em programação, explorar novas tecnologias e construir aplicações práticas. 
-
-O foco principal é manter uma rotina consistente de estudos e prática, combinando exercícios estruturados de CRUD, aprendizado contínuo e entregas semanais.
+Desafio de estudos em paralelo com foco em consistência, domínio de operações CRUD, aprendizado de novas tecnologias e construção de aplicações **Full Stack** do zero.
 
 ---
 
-## 🎯 Objetivos
+## 🎯 Metas do Desafio
 
-- Aprimorar a lógica de programação e resolução de problemas.
-- Desenvolver sistemas completos utilizando operações **CRUD** (*Create, Read, Update, Delete*).
-- Aprender e aplicar novos conceitos e tecnologias a cada semana.
-- Construir e entregar projetos práticos semanalmente.
-- Ganhar experiência real trabalhando em equipe (Pair Programming e divisão de tarefas).
-- Documentar e registrar toda a evolução utilizando **Git** e **GitHub**.
+- [ ] **8 CRUDs completos** (evoluindo da persistência local até banco de dados relacional)
+- [ ] **4 Conteúdos novos** aplicados na prática
+- [ ] **4 Projetos semanais** estruturados e versionados
+- [ ] **Evolução compartilhada** comparando diferentes soluções para os mesmos problemas
 
 ---
 
-## 📅 Rotina Semanal
+## 📅 Cronograma
 
-![Roteiro de Estudos](./roteiro-de-estudos.jpeg)
+### 🟢 Semana 01 — Fundamentos & Persistência Local
+| Dia | Tipo | Atividade |
+| :---: | :--- | :--- |
+| **01** | `CRUD` | CRUD de Estoque |
+| **02** | `CRUD` | CRUD de Restaurante |
+| **03** | `Estudo` | LocalStorage |
+| **04** | `Projeto` | **TaskManager** |
 
-| Dia | Foco | Descrição das Atividades |
-| :--- | :--- | :--- |
-| **Segunda-feira** | `CRUD` | Desenvolver as funcionalidades base do sistema. |
-| **Terça-feira** | `CRUD` | Continuar o desenvolvimento, refatorar e resolver bugs. |
-| **Quarta-feira** | `CRUD` | Finalizar o CRUD e realizar testes no sistema. |
-| **Quinta-feira** | `Conteúdo Novo` | Estudar um novo conceito, ferramenta ou tecnologia. |
-| **Sexta-feira** | `Conteúdo Novo` | Praticar, experimentar e documentar o conteúdo estudado. |
-| **Sábado** | `Projeto` | Construir o projeto semanal aplicando os conhecimentos adquiridos. |
-| **Domingo** | `Projeto` | Finalizar, revisar, testar e publicar o projeto (se possível). |
+### 🔵 Semana 02 — Consumo de APIs & Assincronismo
+| Dia | Tipo | Atividade |
+| :---: | :--- | :--- |
+| **05** | `CRUD` | CRUD de Produtos |
+| **06** | `CRUD` | CRUD de Agendamentos |
+| **07** | `Estudo` | Fetch API e Async/Await |
+| **08** | `Projeto` | **MovieCatalog** |
+
+### 🟡 Semana 03 — Back-end com Node.js
+| Dia | Tipo | Atividade |
+| :---: | :--- | :--- |
+| **09** | `CRUD` | CRUD de Funcionários |
+| **10** | `CRUD` | CRUD de Pedidos |
+| **11** | `Estudo` | Node.js e Express |
+| **12** | `Projeto` | **OrderManager** |
+
+### 🟣 Semana 04 — Banco de Dados & Integração Full Stack
+| Dia | Tipo | Atividade |
+| :---: | :--- | :--- |
+| **13** | `CRUD` | CRUD com PostgreSQL |
+| **14** | `CRUD` | CRUD de Fornecedores |
+| **15** | `Estudo` | PostgreSQL + Node.js |
+| **16** | `Projeto` | **StockManager** |
 
 ---
 
-## 📚 Organização dos Estudos
-
-A estrutura da semana permanece fixa para criar ritmo, enquanto o nível de dificuldade dos desafios evolui ao longo dos 30 dias:
-
-- **CRUD:** Prática contínua de cadastro, listagem, edição e exclusão de dados, aumentando gradualmente a complexidade das regras de negócio.
-- **Conteúdo Novo:** Exploração de conceitos e ferramentas diferentes a cada semana para expandir o repertório técnico.
-- **Projeto Semanal:** Consolidação prática de tudo o que foi estudado e desenvolvido durante a semana.
-
----
-
-## 🛠️ Tecnologias & Ferramentas
-
-As stacks serão definidas conforme os desafios de cada semana, podendo incluir:
+## 🛠️ Stack & Ferramentas
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -58,19 +62,8 @@ As stacks serão definidas conforme os desafios de cada semana, podendo incluir:
 
 ---
 
-## 🤝 Trabalho em Equipe
+## 🤝 Dinâmica do Desafio
 
-O desafio é conduzido em dupla, incentivando a colaboração ativa, o *code review* mútuo e a troca constante de conhecimento. Utilizamos o GitHub como hub central para:
+Este repositório reúne a **minha implementação** dos desafios, realizados em paralelo com um parceiro de estudos:
 
-- Versionamento de código e controle de branches.
-- Registro transparente de commits e alterações.
-- Organização de tarefas (Issues / Projects).
-- Hospedagem e compartilhamento dos repositórios semanais.
-
----
-
-## 📈 Filosofia
-
-> *"Não se trata apenas de escrever código, mas de desenvolver a capacidade de resolver problemas, aprender continuamente e transformar conhecimento em projetos reais."*
-
-**Planeje. Estude. Pratique. Evolua.**
+- **Mesmo escopo, códigos
