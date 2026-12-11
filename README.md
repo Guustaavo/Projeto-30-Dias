@@ -66,4 +66,10 @@ Desafio de estudos em paralelo com foco em consistência, domínio de operaçõe
 
 Este repositório reúne a **minha implementação** dos desafios, realizados em paralelo com um parceiro de estudos:
 
-- **Mesmo escopo, códigos
+- **Mesmo escopo, códigos diferentes:** Ambos desenvolvemos exatamente os mesmos CRUDs e projetos, mas cada um escreve sua própria solução de forma independente, seguindo sua própria lógica, estrutura e estilo de código.
+- **Comparação de abordagens:** Ao concluir cada etapa, revisamos o repositório um do outro para analisar como cada um resolveu o mesmo problema, trocando feedbacks sobre arquitetura, legibilidade e boas práticas.
+- **Compromisso mútuo:** Acompanhamento diário para manter a constância e a disciplina ao longo dos 30 dias.
+
+---
+
+> **PLANEJE. ESTUDE. PRATIQUE. EVOLUA.**
