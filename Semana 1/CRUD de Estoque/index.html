@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Estoque</title>
+    <link rel="stylesheet" href="./style/index.css">
+    <script src="./javascript/index.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Controle de Estoque</h1>
+            <p>Gerencie os produtos cadastrados no sistema</p>
+        </header>
+
+        <!-- Formulário de Cadastro / Edição -->
+        <section class="form-section">
+            <h2 id="form-titulo">Adicionar Produto</h2>
+
+            <form id="form-produto">
+                <!-- Campo oculto útil para saber se está criando (vazio) ou editando (com ID) -->
+                <input type="hidden" id="produto-id">
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="nome">Nome do Produto *</label>
+                        <input type="text" id="nome" placeholder="Ex: Teclado Mecânico">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="categoria">Categoria *</label>
+                        <select id="categoria">
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Eletrônicos">Eletrônicos</option>
+                            <option value="Periféricos">Periféricos</option>
+                            <option value="Escritório">Escritório</option>
+                            <option value="Outros">Outros</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="quantidade">Quantidade *</label>
+                        <input type="number" id="quantidade" placeholder="0" min="0">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="preco">Preço (R$) *</label>
+                        <input type="number" id="preco" placeholder="0.00" step="0.01" min="0">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" id="btn-salvar" class="btn btn-primary" onclick="cadastrarProduto()">Salvar Produto</button>
+                    <button type="button" id="btn-cancelar" class="btn btn-secondary oculto" onclick="cancelarEditar()">Cancelar Edição</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Listagem de Produtos -->
+        <section class="list-section">
+            <div class="list-header">
+                <h2>Itens em Estoque</h2>
+                <input type="text" id="busca" placeholder="Filtrar por nome...">
+            </div>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Categoria</th>
+                            <th>Qtd.</th>
+                            <th>Preço Unit.</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <!-- O JavaScript vai injetar as linhas (<tr>) aqui dentro -->
+                    <tbody id="lista-produtos">
+                        <!-- Exemplo de como uma linha gerada pelo JS deve ficar:
+                        <tr>
+                            <td>Mouse Gamer</td>
+                            <td>Periféricos</td>
+                            <td>15</td>
+                            <td>R$ 120,00</td>
+                            <td class="acoes">
+                                <button class="btn-editar">Editar</button>
+                                <button class="btn-excluir">Excluir</button>
+                            </td>
+                        </tr> 
+                        -->
+                    </tbody>
+                </table>
+            </div>
+            <p id="estado-vazio" class="mensagem-vazia">Nenhum produto cadastrado no estoque.</p>
+        </section>
+    </div>
+</body>
+</html>
