@@ -27,11 +27,18 @@ function limparFormulario() {
 
 function listarProdutos() {
     const listaProdutos = document.getElementById("lista-produtos");
-
-
     listaProdutos.innerHTML = "";
 
-    produtos.forEach(produto => {
+    // 1. Pega o texto digitado na busca (em minúsculo para ignorar maiúsculas/minúsculas)
+    var termoBusca = document.getElementById("busca").value.toLowerCase();
+
+    // 2. Filtra o array original sem apagar os produtos reais
+    var produtosFiltrados = produtos.filter(produto =>
+        produto.nome.toLowerCase().includes(termoBusca)
+    );
+
+
+    produtosFiltrados.forEach(produto => {
         var classeEstoque = Number(produto.quantidade) <= 5 ? "estoque-baixo" : "";
 
         listaProdutos.innerHTML += `
