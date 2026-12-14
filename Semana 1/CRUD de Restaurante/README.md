@@ -9,16 +9,13 @@ Esta pasta recebera uma aplicacao CRUD para gerenciar pratos ou produtos de um r
 - Editar nome, descricao, categoria e preco.
 - Excluir itens do cardapio.
 - Validar campos obrigatorios.
-- Manter os dados no navegador entre recarregamentos.
 
 ## Tecnologias previstas
 
 - HTML
 - CSS
 - JavaScript
-- LocalStorage
 
 ## Entrega esperada
 
-Um CRUD completo de cardapio, com interface clara e armazenamento persistente no navegador.
-
+Um CRUD completo de cardapio, com interface clara e funcoes funcionais.
