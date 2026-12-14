@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Brasa • Gestão de Cardápio</title>
+    <!-- Fontes do Google para dar cara de restaurante bistrô -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+    <script src="./index.js" defer></script>
+</head>
+<body>
+    <header class="top-banner">
+        <div class="banner-content">
+            <span class="tag-restaurante">Bistrô & Parrilla</span>
+            <h1>La Brasa • Cardápio Digital</h1>
+            <p>Painel de gerenciamento de pratos, bebidas e disponibilidade na cozinha</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Formulário de Cadastro / Edição -->
+        <section class="card-section">
+            <div class="section-header">
+                <h2 id="form-titulo">Novo Item no Cardápio</h2>
+                <span class="badge-cozinha">Cozinha Ativa</span>
+            </div>
+
+            <form id="form-prato">
+                <div class="form-grid">
+                    <div class="input-group col-2">
+                        <label for="nome">Nome do Prato / Bebida *</label>
+                        <input type="text" id="nome" placeholder="Ex: Risoto de Cogumelos Trufado">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="categoria">Categoria *</label>
+                        <select id="categoria">
+                            <option value="">Selecione...</option>
+                            <option value="Entradas">Entradas</option>
+                            <option value="Pratos Principais">Pratos Principais</option>
+                            <option value="Massas & Risotos">Massas & Risotos</option>
+                            <option value="Sobremesas">Sobremesas</option>
+                            <option value="Bebidas">Bebidas</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="preco">Preço (R$) *</label>
+                        <input type="number" id="preco" placeholder="0.00" step="0.01" min="0">
+                    </div>
+
+                    <!-- NOVO: Status de disponibilidade -->
+                    <div class="input-group">
+                        <label for="disponivel">Disponibilidade *</label>
+                        <select id="disponivel">
+                            <option value="sim">Disponível no salão</option>
+                            <option value="nao">Esgotado hoje</option>
+                        </select>
+                    </div>
+
+                    <!-- NOVO: Tempo de preparo -->
+                    <div class="input-group">
+                        <label for="tempo">Preparo (min)</label>
+                        <input type="number" id="tempo" placeholder="Ex: 25" min="1">
+                    </div>
+
+                    <!-- NOVO: Descrição dos ingredientes -->
+                    <div class="input-group col-full">
+                        <label for="descricao">Descrição / Ingredientes</label>
+                        <textarea id="descricao" rows="2" placeholder="Ex: Arroz arbóreo, mix de cogumelos frescos, azeite trufado e parmesão 12 meses..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" id="btn-salvar" class="btn btn-primary" onclick="cadastrarPrato()">Adicionar ao Cardápio</button>
+                    <button type="button" id="btn-cancelar" class="btn btn-secondary oculto" onclick="cancelarEditar()">Cancelar Edição</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Listagem do Cardápio -->
+        <section class="card-section">
+            <div class="list-controls">
+                <h2>Pratos Cadastrados</h2>
+                
+                <div class="filtros">
+                    <!-- NOVO: Filtro rápido por categoria -->
+                    <select id="filtro-categoria" onchange="listarPratos()">
+                        <option value="">Todas as categorias</option>
+                        <option value="Entradas">Entradas</option>
+                        <option value="Pratos Principais">Pratos Principais</option>
+                        <option value="Massas & Risotos">Massas & Risotos</option>
+                        <option value="Sobremesas">Sobremesas</option>
+                        <option value="Bebidas">Bebidas</option>
+                    </select>
+
+                    <input type="text" id="busca" placeholder="Buscar prato ou ingrediente..." onkeyup="listarPratos()">
+                </div>
+            </div>
+
+            <!-- Grid de Cards do Cardápio (em vez de tabela) -->
+            <div id="lista-pratos" class="menu-grid">
+                <!-- Exemplo de como um card gerado pelo seu JS vai ficar:
+                <article class="prato-card">
+                    <div class="prato-topo">
+                        <span class="prato-categoria">Massas & Risotos</span>
+                        <span class="status-badge disponivel">Disponível</span>
+                    </div>
+                    <h3 class="prato-nome">Risoto de Cogumelos Trufado</h3>
+                    <p class="prato-desc">Arroz arbóreo, mix de cogumelos frescos, azeite trufado e parmesão.</p>
+                    <div class="prato-info">
+                        <span class="prato-preco">R$ 68,90</span>
+                        <span class="prato-tempo">⏱ 25 min</span>
+                    </div>
+                    <div class="prato-acoes">
+                        <button class="btn-editar" onclick="editarPrato(1)">Editar</button>
+                        <button class="btn-excluir" onclick="excluirPrato(1)">Excluir</button>
+                    </div>
+                </article>
+                -->
+            </div>
+
+            <p id="estado-vazio" class="mensagem-vazia">Nenhum prato cadastrado no cardápio ainda.</p>
+        </section>
+    </main>
+</body>
+</html>
