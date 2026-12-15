@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gus Studying about LocalStorage</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script src="./localstorage.js" defer></script>
+</head>
+
+<body>
+    <header class="topo">
+        <div class="container">
+            <span class="badge">Caderno de Estudos • 14/12/2026</span>
+            <h1>Gus Studying about LocalStorage</h1>
+            <p class="subtitulo">O que eu entendi sobre LocalStorage na prática.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>O que eu entendi</h2>
+            <p>
+                Há alguns dias atrás (no dia 10 de Dezembro de 2026), resolvi aprofundar um pouco mais meus
+                conhecimentos sobre o
+                <strong>LocalStorage</strong>. Resumidamente, ele serve para armazenar dados no próprio navegador,
+                mantendo as informações mesmo após recarregar ou fechar a aba.
+            </p>
+            <p>
+                Isso é útil em vários cenários, como site de vendas com carrinho temporário, jogos simples de
+                navegador para salvar estatísticas ou preferências do usuário.
+            </p>
+
+            <h3>Comandos mais utilizados</h3>
+            <pre class="codigo-bloco"><code>localStorage.setItem("objeto", JSON.stringify(objeto))
+var objeto = JSON.parse(localStorage.getItem("objeto"))
+localStorage.removeItem("objeto")
+localStorage.clear()</code></pre>
+        </section>
+
+        <section class="card">
+            <h2>Exemplo prático: lista de objetos</h2>
+            <p class="descricao-exemplo">
+                Fiz um exemplo prático do uso logo abaixo. Preencha os campos para adicionar um objeto na lista
+                salva no <code>localStorage</code>:
+            </p>
+
+            <form class="form-objeto" id="formObjeto">
+                <div class="campo">
+                    <label for="inputNome">Nome / Título</label>
+                    <input type="text" id="inputNome" placeholder="Ex.: Carrinho ou Fase 1" required />
+                </div>
+
+                <div class="campo">
+                    <label for="inputDetalhe">Detalhe / Valor</label>
+                    <input type="text" id="inputDetalhe" placeholder="Ex.: 3 itens ou 1.250 pts" required />
+                </div>
+
+                <button type="button" class="btn btn-primario" onclick="adicionarObjeto()">Adicionar item</button>
+            </form>
+
+            <ul class="array-infos" id="lista-infos"></ul>
+        </section>
+    </main>
+</body>
+
+</html>

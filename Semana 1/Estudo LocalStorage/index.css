@@ -1,0 +1,229 @@
+:root {
+  --fundo: #f4f6fb;
+  --card: #ffffff;
+  --texto: #1e293b;
+  --texto-suave: #64748b;
+  --primaria: #2563eb;
+  --primaria-hover: #1d4ed8;
+  --borda: #e2e8f0;
+  --codigo-bg: #0f172a;
+  --codigo-texto: #e2e8f0;
+  --perigo: #dc2626;
+  --perigo-bg: #fef2f2;
+  --sombra: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Cabeçalho */
+.topo {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 44px 0;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.topo h1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+/* Cards de conteúdo */
+.card {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--sombra);
+}
+
+.card h2 {
+  font-size: 1.35rem;
+  margin-bottom: 14px;
+  color: #0f172a;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #334155;
+}
+
+.card p + p {
+  margin-top: 12px;
+}
+
+.descricao-exemplo {
+  color: var(--texto-suave);
+  margin-bottom: 18px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #0f172a;
+}
+
+.codigo-bloco {
+  background: var(--codigo-bg);
+  color: var(--codigo-texto);
+  padding: 16px 18px;
+  border-radius: 12px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.codigo-bloco code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+/* Formulário */
+.form-objeto {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 22px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.campo input {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: var(--texto);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo input:focus {
+  outline: none;
+  border-color: var(--primaria);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.btn {
+  height: 42px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primario {
+  background: var(--primaria);
+  color: #ffffff;
+}
+
+.btn-primario:hover {
+  background: var(--primaria-hover);
+}
+
+/* Lista onde os objetos entram (.array-infos / #lista-infos) */
+.array-infos {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.array-infos li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid var(--borda);
+  border-left: 4px solid var(--primaria);
+  border-radius: 12px;
+}
+
+.array-infos li .btn-excluir {
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid #fecaca;
+  background: var(--perigo-bg);
+  color: var(--perigo);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.array-infos li .btn-excluir:hover {
+  background: #fee2e2;
+}
+
+@media (max-width: 640px) {
+  .form-objeto {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-primario {
+    width: 100%;
+  }
+}
