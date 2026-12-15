@@ -46,19 +46,22 @@ localStorage.clear()</code></pre>
                 salva no <code>localStorage</code>:
             </p>
 
-            <form class="form-objeto" id="formObjeto">
+            <div class="form-objeto" id="formObjeto">
                 <div class="campo">
                     <label for="inputNome">Nome / Título</label>
-                    <input type="text" id="inputNome" placeholder="Ex.: Carrinho ou Fase 1" required />
+                    <input type="text" id="inputNome" placeholder="Ex.: Carrinho ou Fase 1" />
                 </div>
 
                 <div class="campo">
                     <label for="inputDetalhe">Detalhe / Valor</label>
-                    <input type="text" id="inputDetalhe" placeholder="Ex.: 3 itens ou 1.250 pts" required />
+                    <input type="text" id="inputDetalhe" placeholder="Ex.: 3 itens ou 1.250 pts" />
                 </div>
 
-                <button type="button" class="btn btn-primario" onclick="adicionarObjeto()">Adicionar item</button>
-            </form>
+                <div class="acoes-form">
+                    <button type="button" class="btn btn-primario" onclick="adicionarObjeto()" id="btn-salvar">Adicionar</button>
+                    <button type="button" class="btn btn-secundario oculto" onclick="cancelarEditar()" id="btn-cancelar">Cancelar</button>
+                </div>
+            </div>
 
             <ul class="array-infos" id="lista-infos"></ul>
         </section>
